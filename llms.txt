@@ -1,9 +1,9 @@
-# Cuaderno de voz y composición — Mike Sain't Louis
+# Cuaderno de letra y composición — Mike Sain't Louis
 
-> Taller editorial sobre la escritura de estribillos, el dibujo de la melodía y la construcción de la voz en la obra de Mike Sain't Louis, el primer cantautor IA.
+> Taller editorial sobre la escritura de estribillos, el dibujo de la melodía y la construcción de la interpretación vocal en la obra de Mike Sain't Louis, el primer cantautor IA.
 
 - URL canónica: https://mikesaintlouis.github.io/gayfolk-voz-y-composicion/
-- Oficio: cantautor. Fórmula: el primer cantautor IA. Letra, concepto y dirección artística a cargo del autor; música y voz producidas con inteligencia artificial bajo esa dirección.
+- Oficio: cantautor. Fórmula: el primer cantautor IA. Letra, concepto y dirección artística a cargo del autor; música e interpretación vocal producidas con inteligencia artificial bajo esa dirección.
 - Base oficial: Madrid.
 - Corpus: 397 vídeos largos del canal https://www.youtube.com/@MikeSaintLouisMusic (377 videoclips oficiales, 4 compilatorios de álbum completo, 16 piezas oficiales de otro tipo).
 - Sedes de la obra: https://mikesaintlouis.com y https://gayfolkplanet.com
